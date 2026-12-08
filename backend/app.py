@@ -104,10 +104,10 @@ def create_app(config_class=Config):
             return send_from_directory(frontend_dir, "index.html")
         return jsonify({"app": "StudyGram", "message": "Frontend not found."}), 200
 
-    return app
+       return app
 
+# Vercel needs a top-level Flask app object
+app = create_app()
 
 if __name__ == "__main__":
-    studygram_app = create_app()
-    # host="0.0.0.0" allows other devices on the same Wi-Fi/hotspot to access the app
-    studygram_app.run(host="0.0.0.0", port=5000, debug=True)
+    app.run(host="0.0.0.0", port=5000, debug=True)
