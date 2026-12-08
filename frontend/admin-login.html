@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login – StudyGram</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-header">
+        <span class="admin-auth-badge">Administrator Portal</span>
+        <h1>Admin Sign In</h1>
+        <p>Restricted to authorized StudyGram moderators and administrators.</p>
+      </div>
+
+      <div id="admin-login-alert" class="alert alert-error hidden"></div>
+
+      <form id="admin-login-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="admin_email">Admin Email</label>
+          <input class="form-control" type="email" id="admin_email" name="email" required placeholder="admin@studygram.local">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="admin_password">Password</label>
+          <input class="form-control" type="password" id="admin_password" name="password" required placeholder="Enter admin password">
+        </div>
+
+        <button type="submit" id="admin-login-btn" class="btn btn-primary" style="width:100%;">
+          Sign In to Admin Dashboard
+        </button>
+      </form>
+
+      <div class="auth-footer">
+        Are you a student? <a href="/login.html">Use Student Login</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">StudyGram • Moderation &amp; Administration</div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/admin.js" defer></script>
+</body>
+</html>

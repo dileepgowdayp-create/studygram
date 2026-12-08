@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyGram – Educational Short-Video Platform</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="page-main">
+    <div class="container">
+      <section class="hero">
+        <div>
+          <span class="badge badge-purple">Academic Short-Video Learning</span>
+          <h1>Scroll Less Distraction. Learn More in Every Minute.</h1>
+          <p>
+            StudyGram is an educational social platform for college students. Discover verified
+            60-second explainers, join your branch communities, save revision reels, and get
+            personalized study recommendations.
+          </p>
+          <div class="hero-actions" id="hero-cta-actions">
+            <a href="/register.html" class="btn btn-primary">Create Student Account</a>
+            <a href="/feed.html" class="btn btn-secondary">Explore Study Feed</a>
+            <a href="/login.html" class="btn btn-outline">Student Login</a>
+          </div>
+        </div>
+
+        <div class="hero-preview-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+            <span class="badge badge-approved">AI Verified • 94% Confidence</span>
+            <span style="font-size:0.82rem;color:#ddd6fe;">Computer Science</span>
+          </div>
+          <h3 style="margin:0 0 8px;">Binary Search in 45 Seconds</h3>
+          <p style="color:#ddd6fe;font-size:0.9rem;margin:0 0 18px;">
+            Clear visual breakdown of O(log n) time complexity with dry-run array pointers.
+          </p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <span class="hashtag-pill">#DSA</span>
+            <span class="hashtag-pill">#Algorithms</span>
+            <span class="hashtag-pill">#CodingInterview</span>
+          </div>
+        </div>
+      </section>
+
+      <section style="margin-bottom:36px;">
+        <div class="page-header">
+          <div>
+            <h2 class="page-title" style="font-size:1.45rem;">Why StudyGram?</h2>
+            <p class="page-subtitle">Built specifically for focused, community-driven student learning.</p>
+          </div>
+        </div>
+
+        <div class="grid-4">
+          <div class="card card-hover">
+            <span class="badge badge-purple">AI Filter</span>
+            <h3 style="margin:12px 0 8px;font-size:1.05rem;">Educational Relevance Check</h3>
+            <p class="page-subtitle">
+              Uploaded videos are screened using TF-IDF &amp; Logistic Regression before reaching the public feed.
+            </p>
+          </div>
+          <div class="card card-hover">
+            <span class="badge badge-purple">For You</span>
+            <h3 style="margin:12px 0 8px;font-size:1.05rem;">Personalized Feed</h3>
+            <p class="page-subtitle">
+              Recommendations adapt to your academic branch, followed topics, searches, likes, and watch time.
+            </p>
+          </div>
+          <div class="card card-hover">
+            <span class="badge badge-purple">Communities</span>
+            <h3 style="margin:12px 0 8px;font-size:1.05rem;">Branch &amp; Topic Groups</h3>
+            <p class="page-subtitle">
+              Automatically join your engineering branch and explore focused hubs like Python, DBMS, OS, and AI.
+            </p>
+          </div>
+          <div class="card card-hover">
+            <span class="badge badge-purple">Revision</span>
+            <h3 style="margin:12px 0 8px;font-size:1.05rem;">Save &amp; Revisit Anytime</h3>
+            <p class="page-subtitle">
+              Bookmark exam-prep clips, follow top student creators, and collaborate through topic comments.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="page-header" style="margin-bottom:16px;">
+          <div>
+            <h2 class="page-title" style="font-size:1.35rem;">Popular Learning Communities</h2>
+            <p class="page-subtitle">Join your academic domain and follow topics that match your syllabus.</p>
+          </div>
+          <a href="/communities.html" class="btn btn-secondary btn-sm">Browse All Communities</a>
+        </div>
+        <div id="landing-communities" class="grid-3">
+          <div class="card" style="background:var(--purple-50);border-color:var(--purple-200);">
+            <strong>Computer Science &amp; Engineering</strong>
+            <p class="page-subtitle">Python, Java, DSA, DBMS, OS, AI, ML, Computer Networks</p>
+          </div>
+          <div class="card" style="background:var(--purple-50);border-color:var(--purple-200);">
+            <strong>Electronics &amp; Communication</strong>
+            <p class="page-subtitle">Digital Logic, Embedded Systems, Signals &amp; VLSI</p>
+          </div>
+          <div class="card" style="background:var(--purple-50);border-color:var(--purple-200);">
+            <strong>Mechanical &amp; Civil Engineering</strong>
+            <p class="page-subtitle">Thermodynamics, CAD, Structural Analysis &amp; Surveying</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      StudyGram • Open-Source Educational Short-Video Platform • <a href="/admin-login.html">Admin Portal</a>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+</body>
+</html>

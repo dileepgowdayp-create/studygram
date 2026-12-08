@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home Study Feed – StudyGram</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/feed.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Home Study Feed</h1>
+          <p class="page-subtitle">Approved educational short videos tailored to your learning profile.</p>
+        </div>
+        <a href="/upload.html" class="btn btn-primary">+ Upload Study Video</a>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-feed-mode="recommended" id="feed-tab-recommended">For You</button>
+        <button class="tab-btn" data-feed-mode="following" id="feed-tab-following">Following</button>
+        <button class="tab-btn" data-feed-mode="latest" id="feed-tab-latest">Latest Approved</button>
+      </div>
+
+      <div class="feed-layout">
+        <section>
+          <div id="feed-stream" class="feed-stream">
+            <div class="loading-box">
+              <div class="spinner"></div>
+              <span>Loading educational videos...</span>
+            </div>
+          </div>
+        </section>
+
+        <aside class="feed-sidebar" id="feed-sidebar">
+          <div class="card" id="sidebar-user-card">
+            <h3 style="margin:0 0 8px;font-size:1.05rem;">Your Study Profile</h3>
+            <p class="page-subtitle" id="sidebar-user-summary">Sign in for personalized topic recommendations.</p>
+            <div style="margin-top:12px;" id="sidebar-user-actions">
+              <a href="/login.html" class="btn btn-secondary btn-sm">Sign In</a>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 10px;font-size:1.05rem;">Trending Topics</h3>
+            <div id="sidebar-topics" class="interest-chip-group" style="display:flex;flex-wrap:wrap;gap:8px;">
+              <span class="form-hint">Loading topics...</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">StudyGram • Approved Educational Content Only</div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/feed.js" defer></script>
+</body>
+</html>

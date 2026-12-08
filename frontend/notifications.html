@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notifications – StudyGram</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="page-main">
+    <div class="container" style="max-width:780px;">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Notifications</h1>
+          <p class="page-subtitle">AI moderation updates, admin review decisions, comments, and new followers.</p>
+        </div>
+        <button type="button" id="mark-all-read-btn" class="btn btn-secondary btn-sm">Mark All as Read</button>
+      </div>
+
+      <div id="notifications-list" class="card">
+        <div class="loading-box">
+          <div class="spinner"></div>
+          <span>Loading notifications...</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">StudyGram • Activity &amp; Moderation Alerts</div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/notifications.js" defer></script>
+</body>
+</html>

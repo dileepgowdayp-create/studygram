@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore &amp; Search – StudyGram</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/feed.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Explore &amp; Search</h1>
+          <p class="page-subtitle">Search by video title, subject, hashtag, or topic and follow subjects you want to master.</p>
+        </div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <form id="search-form" class="grid-3" style="align-items:end;">
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" for="search-input">Keyword or Hashtag</label>
+            <input class="form-control" type="search" id="search-input" placeholder="e.g., recursion, DBMS, #python">
+          </div>
+          <div class="form-group" style="margin-bottom:0;">
+            <label class="form-label" for="subject-filter">Subject Category</label>
+            <select class="form-select" id="subject-filter">
+              <option value="">All Subjects</option>
+            </select>
+          </div>
+          <div style="display:flex;gap:10px;">
+            <button type="submit" class="btn btn-primary" style="flex:1;">Search Videos</button>
+            <button type="button" id="clear-search-btn" class="btn btn-outline">Reset</button>
+          </div>
+        </form>
+
+        <div style="margin-top:18px;padding-top:16px;border-top:1px solid var(--border-light);">
+          <div class="form-label">Follow Topics to Personalize Your Feed</div>
+          <div id="topic-follow-bar" style="display:flex;flex-wrap:wrap;gap:8px;">
+            <span class="form-hint">Loading topics...</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="explore-results" class="video-grid">
+        <div class="loading-box" style="grid-column:1 / -1;">
+          <div class="spinner"></div>
+          <span>Loading educational videos...</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">StudyGram • Explore &amp; Topic Discovery</div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/search.js" defer></script>
+</body>
+</html>

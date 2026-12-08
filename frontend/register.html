@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration – StudyGram</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="auth-wrapper">
+    <div class="auth-card wide">
+      <div class="auth-header">
+        <span class="badge badge-purple">Join StudyGram</span>
+        <h1>Create Your Student Account</h1>
+        <p>Select your academic branch and topics to personalize your study feed.</p>
+      </div>
+
+      <div id="register-alert" class="alert alert-error hidden"></div>
+
+      <form id="register-form" novalidate>
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label" for="full_name">Full Name *</label>
+            <input class="form-control" type="text" id="full_name" name="full_name" required placeholder="e.g., Ananya Sharma">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="email">Email Address *</label>
+            <input class="form-control" type="email" id="email" name="email" required placeholder="you@college.edu">
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label" for="password">Password *</label>
+            <input class="form-control" type="password" id="password" name="password" required minlength="6" placeholder="At least 6 characters">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="confirm_password">Confirm Password *</label>
+            <input class="form-control" type="password" id="confirm_password" name="confirm_password" required minlength="6" placeholder="Re-enter password">
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="form-group">
+            <label class="form-label" for="college">College / Institution *</label>
+            <input class="form-control" type="text" id="college" name="college" required placeholder="Your college name">
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="domain_id">Branch / Domain *</label>
+            <select class="form-select" id="domain_id" name="domain_id" required>
+              <option value="">Loading branches...</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="year_of_study">Year of Study *</label>
+            <select class="form-select" id="year_of_study" name="year_of_study" required>
+              <option value="">Select year</option>
+              <option value="1st Year">1st Year</option>
+              <option value="2nd Year">2nd Year</option>
+              <option value="3rd Year">3rd Year</option>
+              <option value="4th Year">4th Year</option>
+              <option value="Postgraduate">Postgraduate</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Learning Topics of Interest (optional)</label>
+          <div id="interest-chips" class="interest-chip-group">
+            <span class="form-hint">Loading study topics...</span>
+          </div>
+          <div class="form-hint">You will automatically join your branch community and can follow topics anytime.</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="avatar">Profile Picture (optional)</label>
+          <div class="avatar-preview-row">
+            <img id="avatar-preview" class="avatar-preview-img" src="/assets/default-avatar.svg" alt="Avatar preview">
+            <input class="form-control" type="file" id="avatar" name="avatar" accept="image/png,image/jpeg,image/webp">
+          </div>
+          <div class="form-hint">Supported: PNG, JPG, JPEG, WEBP.</div>
+        </div>
+
+        <button type="submit" id="register-btn" class="btn btn-primary" style="width:100%;">
+          Create Student Account
+        </button>
+      </form>
+
+      <div class="auth-footer">
+        Already registered? <a href="/login.html">Log in here</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">StudyGram • Student Learning Community</div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</body>
+</html>

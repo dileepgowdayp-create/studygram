@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Profile – StudyGram</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/feed.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="page-main">
+    <div class="container">
+      <section id="profile-header" class="card" style="margin-bottom:24px;">
+        <div class="loading-box">
+          <div class="spinner"></div>
+          <span>Loading student profile...</span>
+        </div>
+      </section>
+
+      <section id="edit-profile-panel" class="card hidden" style="margin-bottom:24px;">
+        <h2 style="margin-top:0;font-size:1.2rem;">Edit Profile &amp; Study Interests</h2>
+        <form id="edit-profile-form">
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label" for="edit_full_name">Full Name</label>
+              <input class="form-control" type="text" id="edit_full_name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="edit_college">College / Institution</label>
+              <input class="form-control" type="text" id="edit_college" required>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label" for="edit_year">Year of Study</label>
+              <select class="form-select" id="edit_year">
+                <option value="1st Year">1st Year</option>
+                <option value="2nd Year">2nd Year</option>
+                <option value="3rd Year">3rd Year</option>
+                <option value="4th Year">4th Year</option>
+                <option value="Postgraduate">Postgraduate</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="edit_bio">Short Academic Bio</label>
+              <input class="form-control" type="text" id="edit_bio" maxlength="250" placeholder="What are you currently learning?">
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Selected Learning Topics</label>
+            <div id="edit-interest-chips" style="display:flex;flex-wrap:wrap;gap:8px;"></div>
+          </div>
+          <div style="display:flex;gap:10px;">
+            <button type="submit" class="btn btn-primary">Save Changes</button>
+            <button type="button" id="cancel-edit-profile" class="btn btn-outline">Cancel</button>
+          </div>
+        </form>
+      </section>
+
+      <section>
+        <div class="page-header" style="margin-bottom:16px;">
+          <h2 class="page-title" style="font-size:1.35rem;" id="profile-videos-heading">Uploaded Videos</h2>
+        </div>
+        <div id="profile-videos-grid" class="video-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">StudyGram • Student Profile</div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/profile.js" defer></script>
+</body>
+</html>

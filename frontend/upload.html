@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upload Study Video – StudyGram</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/feed.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="page-main">
+    <div class="container" style="max-width:860px;">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Upload Educational Short Video</h1>
+          <p class="page-subtitle">
+            Every upload is screened by StudyGram's AI classifier before appearing in the public study feed.
+          </p>
+        </div>
+      </div>
+
+      <div id="upload-alert" class="alert alert-error hidden"></div>
+      <div id="upload-result-box" class="card hidden" style="margin-bottom:20px;"></div>
+
+      <form id="upload-form" class="card">
+        <div class="grid-2">
+          <div>
+            <div class="form-group">
+              <label class="form-label" for="video_file">Video File (MP4 or WebM, max 50 MB) *</label>
+              <input class="form-control" type="file" id="video_file" name="video_file" accept=".mp4,.webm,video/mp4,video/webm" required>
+              <div class="form-hint" id="file-info-hint">Only browser-compatible .mp4 or .webm files are accepted.</div>
+            </div>
+
+            <div class="video-player-shell landscape" style="border-radius:12px;margin-bottom:16px;">
+              <video id="video-preview" controls preload="metadata" class="hidden"></video>
+              <span id="video-preview-placeholder" style="color:#ddd6fe;font-size:0.9rem;padding:16px;text-align:center;">
+                Select an MP4 or WebM video to preview it here
+              </span>
+            </div>
+          </div>
+
+          <div>
+            <div class="form-group">
+              <label class="form-label" for="title">Video Title *</label>
+              <input class="form-control" type="text" id="title" name="title" required maxlength="150" placeholder="e.g., Quick Guide to SQL Joins">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="subject_category">Subject Category *</label>
+              <select class="form-select" id="subject_category" name="subject_category" required>
+                <option value="">Select subject...</option>
+                <option value="Python">Python</option>
+                <option value="Java">Java</option>
+                <option value="Data Structures and Algorithms">Data Structures and Algorithms</option>
+                <option value="DBMS">DBMS</option>
+                <option value="Operating Systems">Operating Systems</option>
+                <option value="Artificial Intelligence">Artificial Intelligence</option>
+                <option value="Machine Learning">Machine Learning</option>
+                <option value="Computer Networks">Computer Networks</option>
+                <option value="Electronics and Communication">Electronics and Communication</option>
+                <option value="Mechanical">Mechanical</option>
+                <option value="Civil">Civil</option>
+                <option value="Mathematics">Mathematics</option>
+                <option value="Other Academic">Other Academic</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="hashtags">Hashtags *</label>
+              <input class="form-control" type="text" id="hashtags" name="hashtags" required placeholder="#dbms #sql #computerscience">
+            </div>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="description">Description *</label>
+          <textarea class="form-textarea" id="description" name="description" rows="3" required placeholder="Explain what students will learn in this short video..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="transcript">Captions or Transcript (optional, improves AI classification)</label>
+          <textarea class="form-textarea" id="transcript" name="transcript" rows="3" placeholder="Paste key spoken notes or captions..."></textarea>
+        </div>
+
+        <div id="upload-progress-box" class="hidden">
+          <div style="display:flex;justify-content:space-between;font-size:0.88rem;font-weight:600;">
+            <span>Uploading &amp; verifying educational content...</span>
+            <span id="upload-progress-pct">0%</span>
+          </div>
+          <div class="progress-track">
+            <div id="upload-progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+
+        <button type="submit" id="upload-btn" class="btn btn-primary">Upload &amp; Run AI Verification</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">StudyGram • AI-Moderated Educational Uploads</div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/upload.js" defer></script>
+</body>
+</html>

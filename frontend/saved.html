@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Videos – StudyGram</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/feed.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-header">
+        <div>
+          <h1 class="page-title">Saved Study Videos</h1>
+          <p class="page-subtitle">Revisit bookmarked concepts, revision clips, and exam tutorials.</p>
+        </div>
+        <a href="/feed.html" class="btn btn-secondary">Discover More Videos</a>
+      </div>
+
+      <div id="saved-videos-grid" class="video-grid">
+        <div class="loading-box" style="grid-column:1 / -1;">
+          <div class="spinner"></div>
+          <span>Loading saved videos...</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">StudyGram • Saved Revision Library</div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/saved.js" defer></script>
+</body>
+</html>

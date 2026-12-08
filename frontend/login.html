@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Login – StudyGram</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <meta name="theme-color" content="#7c3aed">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header id="navbar" class="navbar"></header>
+
+  <main class="auth-wrapper">
+    <div class="auth-card">
+      <div class="auth-header">
+        <span class="badge badge-purple">Welcome Back</span>
+        <h1>Student Login</h1>
+        <p>Sign in to watch your personalized educational video feed.</p>
+      </div>
+
+      <div id="login-alert" class="alert alert-error hidden"></div>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="login_email">Email Address</label>
+          <input class="form-control" type="email" id="login_email" name="email" required placeholder="you@college.edu">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="login_password">Password</label>
+          <input class="form-control" type="password" id="login_password" name="password" required placeholder="Enter your password">
+        </div>
+
+        <button type="submit" id="login-btn" class="btn btn-primary" style="width:100%;">
+          Log In
+        </button>
+      </form>
+
+      <div class="auth-footer">
+        New to StudyGram? <a href="/register.html">Create a student account</a><br>
+        <span style="display:inline-block;margin-top:8px;">
+          Administrator? <a href="/admin-login.html">Go to Admin Login</a>
+        </span>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">StudyGram • Student Learning Community</div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+  <script src="/js/main.js" defer></script>
+  <script src="/js/auth.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "accuracy": 0.8,
+  "precision": 0.7778,
+  "recall": 1.0,
+  "f1_score": 0.875,
+  "confusion_matrix": [
+    [
+      7,
+      0
+    ],
+    [
+      2,
+      1
+    ]
+  ],
+  "train_samples": 30,
+  "test_samples": 10,
+  "vocabulary_size": 1574,
+  "note": "Small sample dataset for academic prototype. Not production-grade."
+}
