@@ -104,7 +104,6 @@ def create_app(config_class=Config):
             return send_from_directory(frontend_dir, "index.html")
         return jsonify({"app": "StudyGram", "message": "Frontend not found."}), 200
 
-       return app
 
 # Vercel needs a top-level Flask app object
 app = create_app()
